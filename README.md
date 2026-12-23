@@ -4,7 +4,11 @@ SynCore: Dynamic idiomatic graph engine for synergic human–AI co-thinking and 
 
 Instead of relying on subjective semantic parsing, SynCore constructs a dynamic directed graph of idiomatic expressions, filters out conversational noise ("trash sinks" and "foothills"), protects critical cross-domain bridges ("passes"), and measures the dialogue's transition from a fragmented list of theses into a cohesive synergic system.
 
-> **Paper:** E. L. Tsarfin (2026). *SynCore: Synergic Optimization of Human–AI Dialogue Against Context Rot*. (Preprint on Zenodo — *link coming soon*)
+ **Paper:** E. L. Tsarfin (2026). *SynCore: Synergic Optimization of Human–AI Dialogue Against Context Rot*.
+ (Preprint on Zenodo — 10.5281/zenodo.25558863)
+
+Markdown
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25558863.svg)](https://doi.org/10.5281/zenodo.25558863)
 
 ---
 
